@@ -68,6 +68,8 @@ A structured graph does not make a claim true, and a quality gate does not repla
 
 Related thoughts: [What Would Science Look Like with 100,000 AI Agents?](../2026-11-02-science-with-100000-ai-agents/) and [Autonomous GIS as infrastructure?](../2025-04-13-gis-infrastructure/)
 
+My other raw paragraphs for the same paper: [The Spatial Data Gap in Current AI Systems](../2026-12-08-spatial-data-gap/), [Human Oversight as a Future Professional Role](../2026-12-08-human-oversight-role/), and [World Modeling: A Strategic Opportunity for Geography](../2026-12-08-world-modeling-geography/).
+
 ## References
 
 Horvatić, D., & Lipic, T. (2021). Human-centric AI: The symbiosis of human and artificial intelligence. *Entropy*, 23(3), 332. <https://doi.org/10.3390/e23030332>

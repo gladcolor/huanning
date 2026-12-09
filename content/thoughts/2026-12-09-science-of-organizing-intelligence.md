@@ -2,11 +2,8 @@
 title: "The Science of Organizing Intelligence"
 date: '2026-12-09T15:00:00-05:00'
 summary: "AI is changing how humans organize themselves, while artificial intelligence itself needs to be organized to realize its collective potential. These two challenges motivate the Science of Organizing Intelligence, an exploration of how different ways of organizing intelligence can create new capabilities."
-tags:
-- Organizing Intelligence
-- AI for Science
-- Generalized Geography
-- Agent-Hive
+aliases:
+- /post/2026-12-09-science-of-organizing-intelligence/
 ---
 
 *Rethinking organization in the age of AI*
@@ -27,7 +24,7 @@ Over thousands of years, humans have developed diverse forms of organization, in
 
 In this sense, organization is itself a means of creating capabilities.
 
-![Three panels joined by arrows. A hiker standing alone on a rock is labeled Individual (limited capability). Three people reading a map together are labeled Organization (specialization, coordination, shared knowledge). A city skyline with a bridge is labeled New capabilities (e.g., cities, infrastructure, large-scale science).](media/post/organizing-intelligence/individual-to-collective.webp)
+![Three panels joined by arrows. A hiker standing alone on a rock is labeled Individual (limited capability). Three people reading a map together are labeled Organization (specialization, coordination, shared knowledge). A city skyline with a bridge is labeled New capabilities (e.g., cities, infrastructure, large-scale science).](media/thoughts/organizing-intelligence/individual-to-collective.webp)
 
 *Figure 1. From individual capability to collective capability.*
 
@@ -71,7 +68,7 @@ We can begin to explore these possibilities through computational experiments, c
 
 ## Toward a Science of Organizing Intelligence
 
-![A banner reading AI changes the conditions of organization branches into two panels. Left: Rethink human organizations, with a government building, a hospital, and office buildings, asking how our institutions, workflows, and collaboration should be organized in the age of AI. Right: Organize AI intelligence, with connected robot icons, asking how AI agents can be arranged, connected, and coordinated to achieve greater capabilities.](media/post/organizing-intelligence/two-challenges.webp)
+![A banner reading AI changes the conditions of organization branches into two panels. Left: Rethink human organizations, with a government building, a hospital, and office buildings, asking how our institutions, workflows, and collaboration should be organized in the age of AI. Right: Organize AI intelligence, with connected robot icons, asking how AI agents can be arranged, connected, and coordinated to achieve greater capabilities.](media/thoughts/organizing-intelligence/two-challenges.webp)
 
 *Figure 2. Two challenges of organizing intelligence in the AI era.*
 
@@ -93,7 +90,7 @@ The latter deserves to be a subject of scientific inquiry in its own right.
 
 My current research focuses on scientific inquiry as an environment in which to explore these ideas.
 
-[Generalized Geography](../2026-12-04-generalized-geography-meta-model/) investigates how humans and AI agents might share a conceptual framework for understanding and reasoning about the world. [Agent-Hive](../../project/fractal-research-graph/) explores how large numbers of AI agents might organize their research activities and accumulate scientific knowledge.
+[Generalized Geography](../../post/2026-12-04-generalized-geography-meta-model/) investigates how humans and AI agents might share a conceptual framework for understanding and reasoning about the world. [Agent-Hive](../../project/fractal-research-graph/) explores how large numbers of AI agents might organize their research activities and accumulate scientific knowledge.
 
 As intelligence becomes an increasingly accessible resource within scientific cyberinfrastructure, we may have an opportunity to redesign not only the tools of science but also the way scientific inquiry is organized.
 
@@ -111,7 +108,7 @@ Perhaps the future will be shaped not only by how intelligent our AI systems bec
 
 ## Related posts
 
-- [A Meta-Model for Scientific Inquiry in the AI Agent Era](../2026-12-04-generalized-geography-meta-model/): the core idea and concepts of Generalized Geography.
+- [A Meta-Model for Scientific Inquiry in the AI Agent Era](../../post/2026-12-04-generalized-geography-meta-model/): the core idea and concepts of Generalized Geography.
 - [Fractal Research Graph](../../project/fractal-research-graph/) (Agent-Hive): a shared research memory for AI agent swarms.
-- [What Would Science Look Like with 100,000 AI Agents?](../../thoughts/2026-11-02-science-with-100000-ai-agents/)
-- [Influence Triad: How Could We See the World with AI?](../../thoughts/2026-11-26-influence-triad/)
+- [What Would Science Look Like with 100,000 AI Agents?](../2026-11-02-science-with-100000-ai-agents/)
+- [Influence Triad: How Could We See the World with AI?](../2026-11-26-influence-triad/)

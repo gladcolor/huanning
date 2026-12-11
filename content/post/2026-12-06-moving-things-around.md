@@ -67,7 +67,7 @@ Actually, the forces have been with you all along. :)
 
 ---
 
-*For a more formal account, see [Generalized Geography: Toward a Meta-Model for Autonomous GIS](../2026-12-04-generalized-geography-meta-model/). The playful terms forces and things correspond broadly to Influence and Entity in that framework, which also uses the term Trigger-Response Structure. The illustrations are conceptual metaphors, not diagrams of a universal physical force.*
+*For a more formal account, see [Generalized Geography: Toward a Meta-Model for Autonomous GIS](../2026-12-04-generalized-geography-meta-model/). The playful terms forces, things, and agents correspond broadly to Influence, Entity, and Agent in that framework, which also uses the term Trigger-Response Structure. Looking at the same forces and things at different levels, as in Figure 2, corresponds to the fractality of Generalized Geography. The illustrations are conceptual metaphors, not diagrams of a universal physical force.*
 
 ## References
 

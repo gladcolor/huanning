@@ -1,7 +1,7 @@
 ---
 title: "A Meta-Model for Scientific Inquiry in the AI Agent Era"
 date: '2026-12-04T16:00:00-05:00'
-summary: "A short introduction to the core idea and concepts of Generalized Geography (广义地理学): moving things, Influence and Entity, one arrow at many scales, and small triggers with large responses. We propose it as a shared thinking framework for people and AI agent swarms that build scientific models."
+summary: "A short introduction to the core idea and concepts of Generalized Geography (广义地理学): moving things, Influence and Entity, Trigger-Response, Agent, and the fractality that lets the same concepts apply across scales. We propose it as a shared thinking framework for people and AI agent swarms that build scientific models."
 tags:
 - Generalized Geography
 - Autonomous GIS
@@ -28,25 +28,27 @@ From this intuition come two core concepts. **Influence** is what moves or chang
 
 *An Entity as a recognizable influence pattern. The arrows are a visual metaphor, not physical forces, and the dashed ellipse marks an analytical extent, not a material boundary.*
 
-Entities are not passive. They emerge from Influences, and they can in turn exert, pass on, redirect, or block other Influences. A few related concepts complete the vocabulary: **Configuration** (the state, location, connections, and constraints of Entities and Influences), **Mechanism** (how an Influence works), **Agent** (an Entity that chooses actions toward a goal), **Resource** (what an Agent can use), and **Space and Time** (the context for reach, sequence, and delay). Calling a relationship an Influence does not make it causal; a model still has to separate hypothesized relationships from those supported by evidence.
+Entities are not passive. They emerge from Influences, and they can in turn exert, pass on, redirect, or block other Influences. A few related concepts complete the vocabulary: **Configuration** (the state, location, connections, and constraints of Entities and Influences), **Mechanism** (how an Influence works), **Agent** (an Entity capable of selectively organizing and utilizing Influences to pursue its goals), **Resource** (something an Agent can utilize to pursue its goals), and **Space and Time** (the context for reach, sequence, and delay). Calling a relationship an Influence does not make it causal; a model still has to separate hypothesized relationships from those supported by evidence.
 
-## One arrow, many scales
+## Fractality: one arrow, many scales
 
 Whether something is an Influence or an Entity depends on the scale of the question. A city can be one Entity when we study links among cities, and many neighborhoods, roads, households, and institutions when local processes matter. In the same way, one Influence at a coarse scale may contain many interacting Influences and Entities at finer scales.
 
-![Multi-scale view: a coarse-scale Entity in an influence field; one arrow is magnified into a finer field with multiple Influences and an Entity, and one arrow of that is magnified again into two more Entities](media/post/generalized-geography-meta-model/multiscale-influences-entities.webp)
+We call this the **fractality** of Generalized Geography: an Entity or Influence at one level of abstraction can be further examined in terms of interacting Entities and Influences at finer levels. Conversely, finer-scale interactions may be abstracted into broader Entities or Influences. The same conceptual framework can thus be applied again and again across spatial and temporal scales. Fractality here refers to the recurring applicability of the framework, not to mathematical self-similarity of the phenomena themselves.
 
-*One arrow at a coarse scale can open into multiple Influences and Entities at finer scales. Each magnification is a change in analytical resolution.*
+![Fractality of Generalized Geography: a coarse-scale Entity in an influence field; one arrow is magnified into a finer field with multiple Influences and an Entity, and one arrow of that is magnified again into two more Entities](media/post/generalized-geography-meta-model/multiscale-influences-entities.webp)
 
-Take rainfall and mosquitoes. At one scale, rainfall is simply a predictor of mosquito abundance. At a finer scale, the link runs through water collecting and staying in containers, larvae developing, and local conditions. We call this opening of a coarse representation into finer ones **recursive abstraction**. The point is not to model everything, but to make the choice of abstraction visible and to notice when a simple relationship needs a closer look.
+*Fractality of Generalized Geography. One arrow at a coarse scale can open into multiple Influences and Entities at finer scales. The same conceptual framework applies at each level, while the observed configurations may differ.*
+
+Take rainfall and mosquitoes. At one scale, rainfall is simply a predictor of mosquito abundance. At a finer scale, the link runs through water collecting and staying in containers, larvae developing, and local conditions. Moving between broader contexts and finer mechanisms in this way is what we call **fractal reasoning**, enabled by the fractality of Generalized Geography. The research question guides the choice of scale, level of abstraction, and which underlying processes warrant further investigation. The point is not to model everything, but to make the choice of abstraction visible and to notice when a simple relationship needs a closer look.
 
 ## Small triggers, large responses
 
-Influences can also change the conditions under which other Influences work. We call this pattern **trigger-response**. A railway switch is a good example. Moving the switch before a train arrives decides which track the train follows. The switch does not supply the energy that moves the train; it changes the path of a flow that already exists. Without an approaching train, the same action does almost nothing.
+Influences can also change the conditions under which other Influences work. We call this pattern **Trigger-Response**. A railway switch is a good example. Moving the switch before a train arrives decides which track the train follows. The switch does not supply the energy that moves the train; it changes the path of a flow that already exists. Without an approaching train, the same action does almost nothing.
 
-![The trigger-response construct: a channel organizes pre-existing Influences into a Potential Influence; a pivoted deflector, the Trigger-Response Structure, is turned by a small Trigger Influence and sends the flow off as a reorganized influence, the Response](media/post/generalized-geography-meta-model/trigger-response.webp)
+![The Trigger-Response construct: a channel organizes pre-existing Influences into a Potential Influence; a pivoted deflector, the Trigger-Response Structure, is turned by a small Trigger Influence and sends the flow off as a reorganized influence, the Response](media/post/generalized-geography-meta-model/trigger-response.webp)
 
-*The trigger-response construct. A Trigger-Response Structure organizes pre-existing Influences; a small Trigger Influence changes the local configuration and reorganizes them into a response. The channel and deflector are metaphors.*
+*Trigger-Response. A Trigger-Response Structure organizes pre-existing Influences; a small Trigger Influence changes the local configuration and reorganizes them into a response. The channel and deflector are metaphors.*
 
 The same pattern appears in many places: a small computer steering a vehicle that weighs several tons, an opened reservoir gate, a short emergency order that mobilizes a prepared organization, or a failed software component that disrupts many services. In each case, the importance of an Influence depends less on its own size than on the structure through which it can redirect others. Telling apart Influences that change a state directly from those that change the conditions for other processes may help people and agents reason about intervention and control.
 

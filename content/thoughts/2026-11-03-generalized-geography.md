@@ -38,7 +38,7 @@ Influences come in different kinds: physical transport, a control signal, a caus
 
 **Compositionality.** Established domain models, such as a hydrology model or a traffic simulator, should be reusable modules with explicit inputs, outputs, units, spatial support, time steps, resource accounts, uncertainty, and evidence. The goal is to join disciplines, not to reinvent them.
 
-**Recursive abstraction.** An entity can be treated as one unit or opened into a network of smaller entities. A city can start as aggregate demand and capacity; one district can then open into roads, vehicles, drainage, and control rules. Likewise, an influence A→B can open into the chain of mechanisms that carries it. This is the same fractal idea behind my [Fractal Research Graph](../../project/fractal-research-graph/), now applied to runnable models, where opening and closing must keep quantities, units, and boundaries consistent.
+**Fractality.** An entity can be treated as one unit or opened into a network of smaller entities. A city can start as aggregate demand and capacity; one district can then open into roads, vehicles, drainage, and control rules. Likewise, an influence A→B can open into the chain of mechanisms that carries it. This is the same fractal idea behind my [Fractal Research Graph](../../project/fractal-research-graph/), now applied to runnable models, where opening and closing must keep quantities, units, and boundaries consistent.
 
 ## A world of mechanisms, not merely connections
 
